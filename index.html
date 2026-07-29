@@ -1,13 +1,208 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mamedow21</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=Space+Mono:wght@400;700&family=Syne:wght@500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <p>hello</p>
-    <!-- здесь я решил написать хелоу -->
+  <nav class="topnav" id="topnav">
+    <a class="topnav-brand" href="#home">Mamedow21</a>
+    <button class="topnav-toggle" id="topnav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="topnav-menu">
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="topnav-links" id="topnav-menu">
+      <li><a href="#about">обо мне</a></li>
+      <li><a href="#stack">стек</a></li>
+      <li><a href="#design">дизайн</a></li>
+      <li><a href="#work">работы</a></li>
+      <li><a href="#contact">связь</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-bg" id="hero-bg" aria-hidden="true"></div>
+    <div class="hero-caption">
+      <h1>Mamedow21</h1>
+      <p>фронтенд · html / css / js</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <p class="eyebrow">кто я</p>
+      <h2>Фронтенд: вёрстка, js и аккуратный ui.</h2>
+      <div class="about-grid">
+        <p>
+          Верстаю лендинги и небольшие веб-приложения. Чистая структура,
+          нормальная типографика, код без каши.
+        </p>
+        <p>
+          Сейчас во фронте: сетки, анимации, git. Иногда собираю мелкие штуки
+          под себя. Код лежит на GitHub.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-stack" id="stack">
+      <p class="eyebrow">чем пользуюсь</p>
+      <h2>Стек</h2>
+      <ul class="stack-list">
+        <li class="stack-item">
+          <span class="stack-icon" aria-hidden="true">
+            <img src="icons/html.svg" alt="" width="40" height="40">
+          </span>
+          <span class="stack-name">HTML</span>
+          <span class="stack-note">разметка</span>
+        </li>
+        <li class="stack-item">
+          <span class="stack-icon" aria-hidden="true">
+            <img src="icons/css.svg" alt="" width="40" height="40">
+          </span>
+          <span class="stack-name">CSS</span>
+          <span class="stack-note">сетки, анимации</span>
+        </li>
+        <li class="stack-item">
+          <span class="stack-icon" aria-hidden="true">
+            <img src="icons/js.svg" alt="" width="40" height="40">
+          </span>
+          <span class="stack-name">JavaScript</span>
+          <span class="stack-note">логика в браузере</span>
+        </li>
+        <li class="stack-item">
+          <span class="stack-icon" aria-hidden="true">
+            <img src="icons/git.svg" alt="" width="40" height="40">
+          </span>
+          <span class="stack-name">Git</span>
+          <span class="stack-note">ветки, коммиты</span>
+        </li>
+        <li class="stack-item">
+          <span class="stack-icon" aria-hidden="true">
+            <img src="icons/github.svg" alt="" width="40" height="40">
+          </span>
+          <span class="stack-name">GitHub</span>
+          <span class="stack-note">профиль с проектами</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section section-systems" id="design">
+      <p class="eyebrow">дизайн-системы</p>
+      <h2>Google и Apple. Я за Material.</h2>
+      <p class="systems-lead">
+        Google и Apple задают тон интерфейсам.
+        У Google сейчас <strong>Material 3 Expressive</strong> — актуальная ветка Material&nbsp;3 / Material&nbsp;You.
+        У Apple после WWDC&nbsp;2025 — <strong>Liquid Glass</strong>.
+        Обе системы знаю. Если выбирать — чаще беру Google: Material собираю быстро,
+        и интерфейс обычно читается ровнее.
+      </p>
+
+      <div class="systems-grid">
+        <article class="system-card system-card--google is-fav">
+          <header class="system-head">
+            <span class="system-logo" aria-hidden="true">
+              <img src="icons/google.svg" alt="" width="28" height="28">
+            </span>
+            <div>
+              <h3>Google · Material 3 Expressive</h3>
+              <p>мой основной язык</p>
+            </div>
+            <span class="system-badge">предпочитаю</span>
+          </header>
+          <figure class="system-preview">
+            <img src="img/material-m3.png" alt="Интерфейс в стиле Material 3 Expressive" width="1024" height="1536" loading="lazy">
+          </figure>
+          <p>
+            Токены, tonal surfaces, динамический цвет, типографика и motion.
+            Опираюсь на <a href="https://m3.material.io/" target="_blank" rel="noopener noreferrer">m3.material.io</a>
+            и собираю так, чтобы интерфейс читался сразу.
+          </p>
+        </article>
+
+        <article class="system-card system-card--apple">
+          <header class="system-head">
+            <span class="system-logo" aria-hidden="true">
+              <img src="icons/apple.svg" alt="" width="28" height="28">
+            </span>
+            <div>
+              <h3>Apple · Liquid Glass</h3>
+              <p>знаю, реже беру в работу</p>
+            </div>
+          </header>
+          <figure class="system-preview system-preview--glass">
+            <img src="img/liquid-glass.png" alt="Интерфейс в стиле Apple Liquid Glass" width="1024" height="1536" loading="lazy">
+          </figure>
+          <p>
+            Полупрозрачность, рефракция, навигация поверх контента — iOS&nbsp;26 и дальше.
+            Смотрю
+            <a href="https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/" target="_blank" rel="noopener noreferrer">Apple Newsroom</a>
+            и WWDC. Уважаю, но в своих проектах чаще иду через Material.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <p class="eyebrow">что уже есть</p>
+      <h2>Работы</h2>
+      <ul class="work-list">
+        <li>
+          <a class="work-row" href="#" target="_blank" rel="noopener noreferrer">
+            <div>
+              <strong>north-landing</strong>
+              <span>Одностраничник: hero, секции, адаптив под телефон.</span>
+            </div>
+            <span class="work-tags">HTML · CSS · JS</span>
+          </a>
+        </li>
+        <li>
+          <a class="work-row" href="#" target="_blank" rel="noopener noreferrer">
+            <div>
+              <strong>pulse-board</strong>
+              <span>Небольшая панель: карточки, фильтры, тёмная тема.</span>
+            </div>
+            <span class="work-tags">CSS · JS</span>
+          </a>
+        </li>
+        <li>
+          <a class="work-row" href="#" target="_blank" rel="noopener noreferrer">
+            <div>
+              <strong>scroll-lab</strong>
+              <span>Песочница со скроллом и параллаксом — отсюда вырос этот сайт.</span>
+            </div>
+            <span class="work-tags">Git · GitHub</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section section-contact" id="contact">
+      <p class="eyebrow">написать</p>
+      <h2>Если по делу — напиши.</h2>
+      <p class="contact-lead">
+        Удобнее в Telegram. Если интересен код — загляни на GitHub.
+      </p>
+      <div class="contact-links">
+        <a href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:">почта</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Mamedow21</span>
+    <a href="#" target="_blank" rel="noopener noreferrer">github.com/Mamedow21</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
